@@ -1,0 +1,14 @@
+{"name": "Base.UniversalAxiom", "deps": []}
+{"name": "Automorphic.PrincipalCore", "deps": ["Base.UniversalAxiom"]}
+{"name": "Automorphic.SecondaryBridge", "deps": ["Base.UniversalAxiom"]}
+{"name": "Automorphic.VariantAlpha", "deps": ["Automorphic.PrincipalCore", "Automorphic.SecondaryBridge", "Base.UniversalAxiom"]}
+{"name": "Automorphic.VariantBeta", "deps": ["Automorphic.PrincipalCore", "Automorphic.SecondaryBridge", "Base.UniversalAxiom"]}
+{"name": "Automorphic.VariantGamma", "deps": ["Automorphic.PrincipalCore", "Automorphic.SecondaryBridge", "Base.UniversalAxiom"]}
+{"name": "Langlands.ReciprocityStep1", "deps": ["Automorphic.VariantAlpha", "Automorphic.VariantBeta", "Automorphic.VariantGamma"]}
+{"name": "Langlands.ReciprocityStep2", "deps": ["Automorphic.VariantAlpha", "Automorphic.VariantBeta", "Automorphic.VariantGamma"]}
+{"name": "Challenge.HeadlineTheorem", "deps": ["Langlands.ReciprocityStep1", "Langlands.ReciprocityStep2"]}
+{"name": "Challenge.Noise1", "deps": ["Base.UniversalAxiom"]}
+{"name": "Challenge.Noise2", "deps": ["Base.UniversalAxiom"]}
+{"name": "Challenge.Noise3", "deps": ["Base.UniversalAxiom"]}
+{"name": "Challenge.Noise4", "deps": ["Base.UniversalAxiom"]}
+{"name": "Challenge.Noise5", "deps": ["Base.UniversalAxiom"]}
